@@ -1,6 +1,6 @@
-# 🤖 AURA – Multimodal Agentic AI Assistant
+# 🤖 mservice– Multimodal Agentic AI Assistant
 
-**AURA** is a real-time **multimodal AI assistant** capable of seeing, listening, reasoning, and speaking back.  
+**mservice** is a real-time **multimodal AI assistant** capable of seeing, listening, reasoning, and speaking back.  
 It combines **continuous voice capture, Groq Whisper speech-to-text, a LangGraph + Gemini ReAct agent, OpenCV + Groq Vision, ElevenLabs text-to-speech, and a live Gradio web UI** for natural human–AI interaction.
 
 ---
@@ -65,7 +65,7 @@ flowchart TD
 ## 📂 Project Structure
 
 ```text
-AURA-Agentic-Assistant/
+mservice-Agentic-Assistant/
 │
 ├── main.py               # Gradio UI, webcam stream (~30 FPS), and audio-chat loop
 ├── ai_agent.py           # LangGraph ReAct agent and Gemini configuration
@@ -100,7 +100,7 @@ AURA-Agentic-Assistant/
 ### 1️⃣ Clone the Repository
 ```bash
 git clone <your-repository-url>
-cd AURA-Agentic-Assistant
+cd mservice-Agentic-Assistant
 ```
 
 ### 2️⃣ Create & Activate a Virtual Environment
@@ -117,7 +117,7 @@ pip install -r requirements.txt
 ```
 
 ### 4️⃣ Configure Environment Variables
-Create a `.env` file in the root directory (`AURA-Agentic-Assistant/.env`) with your API keys:
+Create a `.env` file in the root directory (`mservice-Agentic-Assistant/.env`) with your API keys:
 ```env
 GROQ_API_KEY=your-groq-api-key
 ELEVENLABS_API_KEY=your-elevenlabs-api-key
@@ -142,7 +142,7 @@ Once started:
 
 ## 💡 Example Queries
 
-Try asking AURA:
+Try asking mservice:
 - *"What do you see in the webcam right now?"*
 - *"How many people are visible in the frame?"*
 - *"Describe what is behind me."*
